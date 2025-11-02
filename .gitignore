@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.production
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+coverage/
+.coverage
+*.cover
+
+# Production
+*.pid
+*.seed
+*.pid.lock
+
+# Misc
+tmp/
+temp/
+*.tmp
+.cache/
+
+# Supervisor logs (keep structure)
+!scripts/
+
+# MongoDB data
+data/
+
+# Uploads
+uploads/
+*.zip
+frontend/node_modules/.cache/default-development/6.pack
+-e 
+# Environment files
+*.env
+*.env.*
+-e 
+# Environment files
+*.env
+*.env.*
+-e 
+# Environment files
+*.env
+*.env.*
+-e 
+# Environment files
+*.env
+*.env.*

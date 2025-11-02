@@ -1,0 +1,26 @@
+{
+  "name": "toolhub-ai",
+  "version": "1.0.0",
+  "description": "Professional SaaS platform with 225+ productivity tools",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/toolhub-ai.git"
+  },
+  "keywords": [
+    "saas",
+    "tools",
+    "calculator",
+    "converter",
+    "productivity"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "setup": "bash deploy.sh",
+    "backend": "cd backend && uvicorn server:app --reload",
+    "frontend": "cd frontend && yarn start",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  }
+}
